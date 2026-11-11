@@ -318,7 +318,6 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 12.21-CL-12353830 | [Reboot](https://builds.rebootfn.org/windows-12.21.zip) · [Google Drive](https://drive.google.com/file/d/1BA5MJEyE9tje7-frrUrXrRcyhnIrcBEP/view) · [FortForge](https://fortforge.co.uk/download/db7c2397-be8c-4a43-833e-9b7503d913d2/build) |
 | 12.30-CL-12493283 | [Reboot](https://builds.rebootfn.org/windows-12.30.zip) · [FortForge](https://fortforge.co.uk/download/a6383658-e670-4c86-9505-0dac8f1505c8/build) |
 | 12.30-CL-12624643 | [FortForge](https://fortforge.co.uk/download/1b5079eb-29e0-4d2b-9185-87559e921eab/build) · [Fn-Archive](https://download.fn-archive.com/FortniteClient-12.30-CL-12624643.7z) |
-| 12.40-CL-12782126 | Unavailable |
 | 12.40-CL-12837456 | [Reboot](https://builds.rebootfn.org/windows-12.40.rar) · [FortForge](https://fortforge.co.uk/download/361ee3ef-9102-4e83-ac28-2ad51c8caf3e/build) |
 | 12.41-CL-12905909 | [Reboot](https://builds.rebootfn.org/windows-12.41.zip) · [Carbon](https://cdn.cbn.lol/12.41) · [JinxArchive](https://bstlar.com/18229/12.41) · [FortForge](https://fortforge.co.uk/download/8d08445d-5862-4c16-b4ad-49cfe84d794d/build) |
 | 12.50-CL-13044369 | [Reboot](https://builds.rebootfn.org/windows-12.50.zip) |
@@ -459,7 +458,6 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 19.30-CL-19027703 | [Carbon](https://cdn.cbn.lol/19.30) · [FortForge](https://fortforge.co.uk/download/a5251910-d1bc-4a43-9aa8-55b8ec8614e1/build) |
 | 19.40-CL-19167615 | [Reboot](https://builds.rebootfn.org/windows-19.40.zip) |
 | 19.40-CL-19215531 | [FortForge](https://fortforge.co.uk/download/148c15f5-6ce8-4ee6-9655-501f691792c1/build) |
-| 19.34 | Unavailable |
 
 ### Season 20 (Chapter 3, Season 2)
 
@@ -665,7 +663,6 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 33.20-CL-39277041 | Unavailable |
 | 33.30-CL-39435251 | Manifest Available |
 | 33.30-CL-39768313 | [FortForge](https://fortforge.co.uk/download/091f4198-6c31-45ed-a46b-ba932f72a624/build) |
-| 33.40 | Unavailable |
 
 ### Season 34 (Chapter 6, Season 2)
 
@@ -692,8 +689,6 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 35.10-CL-42696140 | [FortForge](https://fortforge.co.uk/download/f35bbf57-6fd1-4c73-a6e0-9236ed7d0b2d/build) |
 | 35.10-CL-42906078 | [FortForge](https://fortforge.co.uk/download/2c7334d6-057e-479a-99f4-876ef890a702/build) |
 | 35.20-CL-42911808 | [Reboot](https://builds.rebootfn.org/windows-35.20.zip) · [FortForge](https://fortforge.co.uk/download/58945e35-9354-436e-a8eb-1ca3d10dcbd6/build) · [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTM1LjIwLUNMLTQyOTExODA4IFdJVEhPVVQgQU5ZIE9QVElPTlMuemlw&start=1) |
-| 35.30 | Unavailable |
-| 35.40 | Unavailable |
 
 ### Season 36 (Chapter 6, Season 4)
 
@@ -707,7 +702,6 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 36.20-CL-43847582 | [Reboot](https://builds.rebootfn.org/windows-36.20.zip) · [FortForge](https://fortforge.co.uk/download/355f2747-d7d4-4712-92cb-f2fbde3802fb/build) |
 | 36.20-CL-44118662 | [FortForge](https://fortforge.co.uk/download/dbe530e0-9e8f-46ea-b055-6d261a7cf3f0/build) |
 | 36.30-CL-44367537 | [Reboot](https://builds.rebootfn.org/windows-36.30.zip) · [FortForge](https://fortforge.co.uk/download/e48aec4d-5aa2-4af8-8515-d83d0d386009/build) |
-| 36.40 | Unavailable |
 
 ### Season 37 (Chapter 6, Season 5)
 
@@ -733,10 +727,6 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 38.00-CL-47722112 | [Archive.org](https://archive.org/download/fn-v38-archive/38.00-CL-47722112.zip) · [FortForge](https://fortforge.co.uk/download/db578520-2722-471a-9e59-10feb1ead7a7/build) |
 | 38.10-CL-47888945 | [Reboot](https://builds.rebootfn.org/windows-38.10.zip) · [Archive.org](https://archive.org/download/fn-v38-archive/38.10-CL-47888945.zip) · [FortForge](https://fortforge.co.uk/download/8a6de440-f43f-4439-b14f-42e89dc43459/build) |
 | 38.11-CL-48390828 | [Archive.org](https://archive.org/download/fn-v38-archive/38.11-CL-48390828.zip) · [FortForge](https://fortforge.co.uk/download/c2359619-2f35-415a-9800-c580d680294f/build) · [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTM4LjExLUNMLTQ4MzkwODI4LnppcA&start=1) |
-| 38.20 | Unavailable |
-| 38.30 | Unavailable |
-| 38.40 | Unavailable |
-| 38.41 | Unavailable |
 
 ---
 
@@ -785,7 +775,6 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 41.20-CL-55550516 | [FortForge](https://fortforge.co.uk/download/af5f8e03-3bb1-4293-a8b4-132bee046070/build) |
 | 41.30-CL-55979764 | Manifest Available |
 | 41.30-CL-56430492 | [FortForge](https://fortforge.co.uk/download/f780e8e1-9e55-4b2e-a37c-acb86ad5e926/build) |
-| 41.40 | Unavailable |
 
 ### Season 42 (Chapter 7, Season 4)
 
