@@ -790,7 +790,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 42.40-CL-59086525 | [FortForge](https://fortforge.co.uk/download/a7b2b807-e288-41af-abb7-b043e6fdf07a/build) |
 | 42.40-CL-59343437 | Manifest Available |
 
-### Season 43 (Chapter 8, Season 1 - Current)
+### Season 43 (Chapter 7 Mini Season 1 - Current)
 
 | Build | Download Links |
 | :--- | :--- |
