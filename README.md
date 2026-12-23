@@ -14,6 +14,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 - [Chapter 5](#chapter-5)
 - [Chapter 6](#chapter-6)
 - [Chapter 7](#chapter-7)
+- [Chapter 8](#chapter-8)
 - [Other](#other--qa-builds)
 - [Credits & Sources](#credits--sources)
 
@@ -121,7 +122,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | :--- | :--- |
 | 1.11.0 (Release-Cert-CL-3807424) | [Reboot](https://builds.rebootfn.org/windows-1.11.zip) · [FortForge](https://fortforge.co.uk/download/1c352e74-6a8a-4f08-8fcc-822ca372a10b/build) |
 | 2.1.0 (Release-Cert-CL-3825894) | [Reboot](https://builds.rebootfn.org/windows-2.1.0.zip) · [FortForge](https://fortforge.co.uk/download/d23215f7-38e3-48e1-9c01-48ecede2d51d/build) |
-| 2.2.0 (2.2.0-CL-3841827) | [Reboot](https://builds.rebootfn.org/windows-2.02.zip) · [FortForge](https://fortforge.co.uk/download/2216a5ae-2a4c-4faf-830d-3e0cc106f01d/build) · [Carbon](https://cdn.cbn.lol/2.20) |
+| 2.2.0 (2.2.0-CL-3841827) | [Reboot](https://builds.rebootfn.org/windows-2.02.zip) · [FortForge](https://fortforge.co.uk/download/2216a5ae-2a4c-4faf-830d-3e0cc106f01d/build) |
 | 2.3.0 (2.3.0-CL-3847564) | [Reboot](https://builds.rebootfn.org/windows-2.3.rar) · [FortForge](https://fortforge.co.uk/download/c56ef236-f9aa-4f78-b51b-af89af5fe994/build) |
 | 2.3.2 (2.3.2-CL-3856999) | Lost |
 | 2.4.0 (2.4.0-CL-3858292) | [Reboot](https://builds.rebootfn.org/windows-2.4.0.zip) · [FortForge](https://fortforge.co.uk/download/eac06d57-f3ea-422f-8690-ad8d23899d66/build) |
@@ -194,7 +195,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 6.10 (6.10-CL-4464155) | [Reboot](https://builds.rebootfn.org/windows-6.10.rar) · [FortForge](https://fortforge.co.uk/download/acdcf849-07f6-4647-bf7d-16461552da8b/build) |
 | 6.10.1 (6.10-CL-4476098) | [Reboot](https://builds.rebootfn.org/windows-6.10.1.rar) · [FortForge](https://fortforge.co.uk/download/3171db3f-0c3b-4e62-8c7b-adc1ff3cc1bc/build) |
 | 6.10.2 (6.10-CL-4480234) | [Reboot](https://builds.rebootfn.org/windows-6.10.2.rar) · [Google Drive](https://drive.google.com/file/d/1z0S3S8Khz8hY8qL7UbL9FYti5u6qVxsr/view) · [FortForge](https://fortforge.co.uk/download/2f4538d2-9f6a-42be-b39b-b93e26381f42/build) |
-| 6.20 (6.20-CL-4497486) | [Reboot](https://builds.rebootfn.org/windows-6.20.zip) · [FN-Archive](https://download.fn-archive.com/FortniteClient-6.20-CL-4497486.rar) · [FortForge](https://fortforge.co.uk/download/88744d14-bac1-440b-a39b-8e0b92f5c8e5/build) · [Carbon](https://cdn.cbn.lol/6.20) |
+| 6.20 (6.20-CL-4497486) | [Reboot](https://builds.rebootfn.org/windows-6.20.zip) · [FN-Archive](https://download.fn-archive.com/FortniteClient-6.20-CL-4497486.rar) · [FortForge](https://fortforge.co.uk/download/88744d14-bac1-440b-a39b-8e0b92f5c8e5/build) |
 | 6.20.1 (6.20-CL-4504220) | Lost |
 | 6.21 (6.21-CL-4526925) | [Reboot](https://builds.rebootfn.org/windows-6.21.rar) · [EraFN](https://public-build-archives-bucket.erafn.dev/6.21.zip) · [FortForge](https://fortforge.co.uk/download/773161e6-c567-479e-869b-a7538a33ab94/build) · [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTYuMjEtQ0wtNDUyNjkyNS56aXA&start=1) |
 | 6.21.1 (6.21-CL-4531851) | Lost |
@@ -252,7 +253,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 9.10 (9.10-CL-6573057) | [Reboot](https://builds.rebootfn.org/windows-9.10.rar) · [JinxArchive](https://bstlar.com/18229/9.10) · [FortForge](https://fortforge.co.uk/download/59cdc0e6-a497-46ad-825e-17f5c8f35115/build) |
 | 9.10.1 (9.10-CL-6616201) | Lost |
 | 9.10.2 (9.10-CL-6639283) | [FortForge](https://fortforge.co.uk/download/942517ec-a6ed-4e93-895b-da03273ce715/build) |
-| 9.20 (9.20-CL-6822798) | [Reboot](https://builds.rebootfn.org/windows-9.20.zip) · [FortForge](https://fortforge.co.uk/download/e3550789-46eb-4efe-86ce-ca3f955e6feb/build) · [Carbon](https://cdn.cbn.lol/9.20) · [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTkuMjAtQ0wtNjgyMjc5OC5yYXI&start=1) |
+| 9.20 (9.20-CL-6822798) | [Reboot](https://builds.rebootfn.org/windows-9.20.zip) · [FortForge](https://fortforge.co.uk/download/e3550789-46eb-4efe-86ce-ca3f955e6feb/build) · [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTkuMjAtQ0wtNjgyMjc5OC5yYXI&start=1) |
 | 9.21 (9.21-CL-6922310) | [Reboot](https://builds.rebootfn.org/windows-9.21.zip) · [FortForge](https://fortforge.co.uk/download/80e93f1d-5747-4cb8-a51c-2557b8f751b9/build) |
 | 9.30 (9.30-CL-7021684) | [Reboot](https://builds.rebootfn.org/windows-9.30.zip) |
 | 9.30.1 (9.30-CL-7095426) | [FortForge](https://fortforge.co.uk/download/656cbb28-8de5-4506-850d-b0e971ba9eda/build) |
@@ -274,7 +275,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 10.31 (10.31-CL-8723043) | [Reboot](https://builds.rebootfn.org/windows-10.31.zip) · [FortForge](https://fortforge.co.uk/download/ed20218b-343b-4983-83eb-f0302b164de0/build) |
 | 10.40 (10.40-CL-8970213) | [Reboot](https://builds.rebootfn.org/windows-10.40.rar) · [JinxArchive](https://bstlar.com/18229/10.40) · [FortForge](https://fortforge.co.uk/t/bf030bdebf967443be4a94a00fe8c65085f8e848be6e99b5) |
 | 10.40.1 (10.40-CL-9302865) | Lost |
-| 10.40.2 (10.40-CL-9380822) | [Archive.org](https://archive.org/download/Fortnite-10.40-CL-9380822.rar/10.40-CL-9380822.rar) · [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTEwLjQwLUNMLTkzODA4MjIucmFy&start=1) · [Carbon](https://cdn.cbn.lol/10.40) · [FortForge](https://fortforge.co.uk/download/88a72c52-c36d-4d72-98af-780e2edfc1ef/build) |
+| 10.40.2 (10.40-CL-9380822) | [Archive.org](https://archive.org/download/Fortnite-10.40-CL-9380822.rar/10.40-CL-9380822.rar) · [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTEwLjQwLUNMLTkzODA4MjIucmFy&start=1) · [FortForge](https://fortforge.co.uk/download/88a72c52-c36d-4d72-98af-780e2edfc1ef/build) |
 
 ---
 
@@ -290,7 +291,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 11.10-CL-9844520 | [Reboot](https://builds.rebootfn.org/windows-11.10.zip) |
 | 11.10-CL-9901083 | [FN-Archive](https://download.fn-archive.com/FortniteClient-11.10-CL-9901083.7z) · [Archive.org](https://archive.org/download/fn-v11-archive/builds/11.10-CL-9901083.7z) · [FortForge](https://fortforge.co.uk/download/457ebf74-849f-4aa2-8d42-b9e31beb1684/build) |
 | 11.11-CL-10082788 | [Reboot](https://builds.rebootfn.org/windows-11.11.zip) · [FortForge](https://fortforge.co.uk/download/1ce6744c-690a-40fa-bf44-8d65dd63ec3d/build) · [Archive.org](https://archive.org/download/fn-v11-archive/builds/11.11-CL-10082788.7z) |
-| 11.20-CL-10297577 | [Reboot](https://builds.rebootfn.org/windows-11.20.zip) · [FortForge](https://fortforge.co.uk/download/ad17f8df-b909-4968-9aea-6d1915210ce8/build) · [Archive.org](https://archive.org/download/fn-v11-archive/builds/11.20-CL-10297577.7z) · [Carbon](https://cdn.cbn.lol/11.20) |
+| 11.20-CL-10297577 | [Reboot](https://builds.rebootfn.org/windows-11.20.zip) · [FortForge](https://fortforge.co.uk/download/ad17f8df-b909-4968-9aea-6d1915210ce8/build) · [Archive.org](https://archive.org/download/fn-v11-archive/builds/11.20-CL-10297577.7z) |
 | 11.20-CL-10328358 | Lost |
 | 11.21-CL-10481509 | [Reboot](https://builds.rebootfn.org/windows-11.21.zip) · [FortForge](https://fortforge.co.uk/download/704543f6-9567-4e72-8ce2-311f298957e0/build) · [Archive.org](https://archive.org/download/fn-v11-archive/builds/11.21-CL-10481509.7z) |
 | 11.30-CL-10639804 | [Reboot](https://builds.rebootfn.org/windows-11.30.zip) |
@@ -302,7 +303,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 11.40-CL-11039906 | [FN-Archive](https://download.fn-archive.com/FortniteClient-11.40-CL-11039906.7z) · [Archive.org](https://archive.org/download/fn-v11-archive/builds/11.40-CL-11039906.7z) · [FortForge](https://fortforge.co.uk/download/25e2e892-e9c1-4b24-8ac5-05f6d00a15e4/build) |
 | 11.40-CL-11109625 | Lost |
 | 11.50-CL-11204868 | [Reboot](https://builds.rebootfn.org/windows-11.50.zip) |
-| 11.50-CL-11265652 | [Archive.org](https://archive.org/download/fn-v11-archive/builds/11.50-CL-11265652.7z) · [Carbon](https://cdn.cbn.lol/11.50) · [FortForge](https://fortforge.co.uk/download/033309b3-6b68-4bae-9730-e20a49488544/build) |
+| 11.50-CL-11265652 | [Archive.org](https://archive.org/download/fn-v11-archive/builds/11.50-CL-11265652.7z) · [FortForge](https://fortforge.co.uk/download/033309b3-6b68-4bae-9730-e20a49488544/build) |
 
 ### Season 12 (Chapter 2, Season 2)
 
@@ -334,7 +335,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 13.00-CL-13649278 | [Reboot](https://builds.rebootfn.org/windows-13.00.rar) · [FortForge](https://fortforge.co.uk/download/39253503-51df-4acf-a770-480ac1fb5377/build) |
 | 13.00-CL-13696059 | Lost |
 | 13.00-CL-13715544 | [Archive.org](https://archive.org/download/fortnite-cl-13715544/Fortnite-cl-13715544.7z) · [FortForge](https://fortforge.co.uk/download/108ea258-bc5f-473c-8d43-5bc24ba338fb/build) |
-| 13.20-CL-13777676 | [Reboot](https://builds.rebootfn.org/windows-13.20.rar) · [Carbon](https://cdn.cbn.lol/13.20) · [FortForge](https://fortforge.co.uk/download/a873e2db-0470-457e-b0fc-13ddcac83db3/build) |
+| 13.20-CL-13777676 | [Reboot](https://builds.rebootfn.org/windows-13.20.rar) · [FortForge](https://fortforge.co.uk/download/a873e2db-0470-457e-b0fc-13ddcac83db3/build) |
 | 13.30-CL-13884634 | [Reboot](https://builds.rebootfn.org/windows-13.30.rar) · [FortForge](https://fortforge.co.uk/download/93b2b6bf-04f0-47ea-bdef-922f42494c1c/build) |
 | 13.40-CL-14008768 | [JinxArchive](https://bstlar.com/18229/13.40) |
 | 13.40-CL-14036559 | Unavailable |
@@ -349,15 +350,15 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 14.00-CL-14211474 | [FortForge](https://fortforge.co.uk/download/9434bf47-9020-4f44-8552-c5dbd8333687/build) |
 | 14.10-CL-14276912 | [Reboot](https://builds.rebootfn.org/windows-14.10.rar) |
 | 14.10-CL-14288110 | Lost |
-| 14.10-CL-14312695 | [Carbon](https://cdn.cbn.lol/14.10) · [FortForge](https://fortforge.co.uk/download/fb87988b-c672-46e0-87a3-f14c9888472c/build) |
+| 14.10-CL-14312695 | [FortForge](https://fortforge.co.uk/download/fb87988b-c672-46e0-87a3-f14c9888472c/build) |
 | 14.20-CL-14354056 | [Reboot](https://builds.rebootfn.org/windows-14.20.rar) |
 | 14.20-CL-14375974 | Lost |
-| 14.20-CL-14384759 | [Carbon](https://cdn.cbn.lol/14.20) · [FortForge](https://fortforge.co.uk/download/2a140085-1478-49b1-8e21-045ef78d3133/build) |
+| 14.20-CL-14384759 | [FortForge](https://fortforge.co.uk/download/2a140085-1478-49b1-8e21-045ef78d3133/build) |
 | 14.30-CL-14456520 | [Reboot](https://builds.rebootfn.org/windows-14.30.rar) · [Gofile #1](https://gofile.io/d/47NC7f) · [FortForge](https://fortforge.co.uk/download/16e65d10-af1a-4e35-aabc-46c831a5b2b0/build) · [Gofile #2](https://store4.gofile.io/download/web/15591799-d688-4330-a1a4-72ebca8806ab/14.30-CL-14456520.rar) |
 | 14.40-CL-14512399 | [Reboot](https://builds.rebootfn.org/windows-14.40.rar) · [JinxArchive](https://bstlar.com/18229/14.40) |
 | 14.40-CL-14550713 | [Nebula](https://cdn.nebulafn.com/14.40-CL-14550713.rar) · [FortForge](https://fortforge.co.uk/download/18940067-524a-4601-98b4-1f742b1a4c18/build) |
 | 14.50-CL-14617811 | [Reboot](https://builds.rebootfn.org/windows-14.50.zip) |
-| 14.50-CL-14643651 | [Carbon](https://cdn.cbn.lol/14.50) · [FortForge](https://fortforge.co.uk/download/9a2d54ee-c9e0-48ff-ad99-2f9a95376126/build) |
+| 14.50-CL-14643651 | [FortForge](https://fortforge.co.uk/download/9a2d54ee-c9e0-48ff-ad99-2f9a95376126/build) |
 | 14.60-CL-14756138 | [Reboot](https://builds.rebootfn.org/windows-14.60.zip) · [JinxArchive](https://bstlar.com/18229/14.60) |
 | 14.60-CL-14785135 | Lost |
 | 14.60-CL-14786821 | [FortForge](https://fortforge.co.uk/download/564d4689-db2a-44d4-87c0-8a464929dca9/build) |
@@ -370,7 +371,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 15.00-CL-14835335 | [FN-Archive](https://download.fn-archive.com/FortniteClient-15.00-CL-14835335.7z) · [FortForge](https://fortforge.co.uk/download/cf39b55a-41b9-41ab-aa64-ec074ea544a6/build) |
 | 15.10-CL-14904303 | [Reboot](https://builds.rebootfn.org/windows-15.10.zip) |
 | 15.10-CL-14937640 | [FortForge](https://fortforge.co.uk/download/3ae418e5-67fe-45ea-9fef-959e27b16a1e/build) |
-| 15.10-CL-15014719 | [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTE1LjEwLUNMLTE1MDE0NzE5LnppcA&start=1) · [Carbon](https://cdn.cbn.lol/15.10) · [FortForge](https://fortforge.co.uk/download/544ce049-61ba-4f58-bcbc-c013ebcb3bb4/build) |
+| 15.10-CL-15014719 | [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTE1LjEwLUNMLTE1MDE0NzE5LnppcA&start=1) · [FortForge](https://fortforge.co.uk/download/544ce049-61ba-4f58-bcbc-c013ebcb3bb4/build) |
 | 15.20-CL-15033494 | [Reboot](https://builds.rebootfn.org/windows-15.20.zip) |
 | 15.20-CL-15070882 | [FortForge](https://fortforge.co.uk/download/2a97ee62-a114-4863-8747-542a50d47273/build) |
 | 15.21-CL-15083856 | [Reboot](https://builds.rebootfn.org/windows-15.21.zip) · [FN-Archive](https://download.fn-archive.com/FortniteClient-15.21-CL-15083856.7z) · [FortForge](https://fortforge.co.uk/download/594f7654-cbaf-4224-9259-aa7e770c61af/build) |
@@ -411,16 +412,16 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | Build | Download Links |
 | :--- | :--- |
 | 17.00-CL-16555138 | [Reboot](https://builds.rebootfn.org/windows-17.00.rar) |
-| 17.00-CL-16593740 | [Carbon](https://cdn.cbn.lol/17.00) · [FortForge](https://fortforge.co.uk/download/cb650026-6682-45ef-8452-13de9394f424/build) |
+| 17.00-CL-16593740 | [FortForge](https://fortforge.co.uk/download/cb650026-6682-45ef-8452-13de9394f424/build) |
 | 17.10-CL-16701187 | [Reboot](https://builds.rebootfn.org/windows-17.10.zip) |
 | 17.10-CL-16745144 | [FortForge](https://fortforge.co.uk/download/98450244-dff7-4acf-b794-97a8980fd98c/build) |
 | 17.20-CL-16868155 | [Reboot](https://builds.rebootfn.org/windows-17.20.zip) · [FN-Archive](https://download.fn-archive.com/FortniteClient-17.20-CL-16868155.7z) · [FortForge](https://fortforge.co.uk/download/a7245821-6e30-461e-909c-73aa90418f03/build) |
 | 17.21-CL-16949556 | [Reboot](https://builds.rebootfn.org/windows-17.21.zip) |
 | 17.21-CL-16967001 | [FortForge](https://fortforge.co.uk/download/77e5b41b-2b97-440f-8f06-e97df654d220/build) |
-| 17.30-CL-17004569 | [Reboot](https://builds.rebootfn.org/windows-17.30.zip) · [Carbon](https://cdn.cbn.lol/17.30) · [Mirror](https://cdn.fortmp.dev/17.30.zip) · [JinxArchive](https://bstlar.com/18229/17.30) · [FortForge](https://fortforge.co.uk/download/911ce59c-da59-4ee1-989c-dba9110f7e49/build) |
+| 17.30-CL-17004569 | [Reboot](https://builds.rebootfn.org/windows-17.30.zip) · [Mirror](https://cdn.fortmp.dev/17.30.zip) · [JinxArchive](https://bstlar.com/18229/17.30) · [FortForge](https://fortforge.co.uk/download/911ce59c-da59-4ee1-989c-dba9110f7e49/build) |
 | 17.40-CL-17162853 | Unavailable |
 | 17.40-CL-17215766 | [Reboot](https://builds.rebootfn.org/windows-17.40.zip) |
-| 17.40-CL-17269705 | [FN-Archive](https://download.fn-archive.com/FortniteClient-17.40-CL-17269705.7z) · [Carbon](https://cdn.cbn.lol/17.40) · [FortForge](https://fortforge.co.uk/download/23ef9c56-2fa7-4ca2-baf3-4d87fff6d7f4/build) |
+| 17.40-CL-17269705 | [FN-Archive](https://download.fn-archive.com/FortniteClient-17.40-CL-17269705.7z) · [FortForge](https://fortforge.co.uk/download/23ef9c56-2fa7-4ca2-baf3-4d87fff6d7f4/build) |
 | 17.50-CL-17328477 | [Reboot](https://builds.rebootfn.org/windows-17.50.zip) · [JinxArchive](https://bstlar.com/18229/17.50) |
 | 17.50-CL-17388565 | [Google Drive](https://drive.google.com/file/d/1VXCEHI5NrvYxRd-PcG_gF-zH9OBIQcee/view) · [Kikai](https://r2.kikai.win/17.50.zip) · [FortForge](https://fortforge.co.uk/download/895e2220-bf49-4ea4-a8db-a52ff699af73/build) |
 
@@ -436,7 +437,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 18.20-CL-17792290 | [FN-Archive](https://download.fn-archive.com/FortniteClient-18.20-CL-17792290.7z) · [FortForge](https://fortforge.co.uk/download/9fdc1329-3ce9-40b4-9d1c-7c7755313c8c/build) |
 | 18.21-CL-17811397 | [Reboot](https://builds.rebootfn.org/windows-18.21.zip) · [FN-Archive](https://download.fn-archive.com/FortniteClient-18.21-CL-17811397.7z) · [FortForge](https://fortforge.co.uk/download/8a5048a9-0c71-4a42-9c72-f511782fe4b4/build) |
 | 18.30-CL-17882303 | [Reboot](https://builds.rebootfn.org/windows-18.30.zip) · [FortForge](https://fortforge.co.uk/download/1884f5d9-4c5e-4f90-8055-abbf26e78861/build) |
-| 18.40-CL-18163738 | [Reboot](https://builds.rebootfn.org/windows-18.40.zip) · [JinxArchive](https://bstlar.com/18229/18.40) · [FortForge](https://fortforge.co.uk/download/ce508e2c-a69c-4ddc-9d63-49d1013cb7d5/build) · [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTE4LjQwLUNMLTE4MTYzNzM4Ljd6&start=1) · [Carbon](https://cdn.cbn.lol/18.40) |
+| 18.40-CL-18163738 | [Reboot](https://builds.rebootfn.org/windows-18.40.zip) · [JinxArchive](https://bstlar.com/18229/18.40) · [FortForge](https://fortforge.co.uk/download/ce508e2c-a69c-4ddc-9d63-49d1013cb7d5/build) · [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTE4LjQwLUNMLTE4MTYzNzM4Ljd6&start=1) |
 
 ---
 
@@ -455,7 +456,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 19.10-CL-18675304 | [FortForge](https://fortforge.co.uk/download/bb7ccb3a-fead-4ccd-85e8-9020231b7639/build) |
 | 19.20-CL-18775446 | [Reboot](https://builds.rebootfn.org/windows-19.20.zip) · [FortForge](https://fortforge.co.uk/download/ba41c36d-6b87-4776-ba21-02a87471b4cb/build) · [Archive.org](https://archive.org/download/19.20-cl-18775446/19.20-CL-18775446.zip) |
 | 19.30-CL-18948597 | [Reboot](https://builds.rebootfn.org/windows-19.30.rar) |
-| 19.30-CL-19027703 | [Carbon](https://cdn.cbn.lol/19.30) · [FortForge](https://fortforge.co.uk/download/a5251910-d1bc-4a43-9aa8-55b8ec8614e1/build) |
+| 19.30-CL-19027703 | [FortForge](https://fortforge.co.uk/download/a5251910-d1bc-4a43-9aa8-55b8ec8614e1/build) |
 | 19.40-CL-19167615 | [Reboot](https://builds.rebootfn.org/windows-19.40.zip) |
 | 19.40-CL-19215531 | [FortForge](https://fortforge.co.uk/download/148c15f5-6ce8-4ee6-9655-501f691792c1/build) |
 
@@ -464,15 +465,15 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | Build | Download Links |
 | :--- | :--- |
 | 20.00-CL-19381079 | Unavailable |
-| 20.00-CL-19458861 | [Reboot](https://builds.rebootfn.org/windows-20.00.rar) · [Carbon](https://cdn.cbn.lol/20.00) · [FortForge](https://fortforge.co.uk/download/309e6724-aeda-4495-865d-8d18d1526ff0/build) |
+| 20.00-CL-19458861 | [Reboot](https://builds.rebootfn.org/windows-20.00.rar) · [FortForge](https://fortforge.co.uk/download/309e6724-aeda-4495-865d-8d18d1526ff0/build) |
 | 20.00-CL-19532288 | Unavailable |
-| 20.10-CL-19598943 | [Reboot](https://builds.rebootfn.org/windows-20.10.zip) · [Carbon](https://cdn.cbn.lol/20.10) · [FortForge](https://fortforge.co.uk/download/6597ec1d-38aa-4ffe-a9cb-d57a046a3870/build) |
-| 20.20-CL-19751212 | [Reboot](https://builds.rebootfn.org/windows-20.20.zip) · [Carbon](https://cdn.cbn.lol/20.20) · [FortForge](https://fortforge.co.uk/download/e8d63af9-4484-4b5e-b9ae-52b6c6bf99d5/build) |
+| 20.10-CL-19598943 | [Reboot](https://builds.rebootfn.org/windows-20.10.zip) · [FortForge](https://fortforge.co.uk/download/6597ec1d-38aa-4ffe-a9cb-d57a046a3870/build) |
+| 20.20-CL-19751212 | [Reboot](https://builds.rebootfn.org/windows-20.20.zip) · [FortForge](https://fortforge.co.uk/download/e8d63af9-4484-4b5e-b9ae-52b6c6bf99d5/build) |
 | 20.20-CL-19896998 | Unavailable |
 | 20.30-CL-19950687 | [Reboot](https://builds.rebootfn.org/windows-20.30.zip) · [FortForge](https://fortforge.co.uk/download/0be5be95-64b4-49e3-be60-c63766baa022/build) |
 | 20.30-CL-20037261 | Unavailable |
 | 20.40-CL-20175294 | [Reboot](https://builds.rebootfn.org/windows-20.40.zip) |
-| 20.40-CL-20244966 | [Carbon](https://cdn.cbn.lol/20.40) · [FortForge](https://fortforge.co.uk/download/4a69e13d-476f-49cf-9c3f-2c8f565d294b/build) |
+| 20.40-CL-20244966 | [FortForge](https://fortforge.co.uk/download/4a69e13d-476f-49cf-9c3f-2c8f565d294b/build) |
 
 ### Season 21 (Chapter 3, Season 3)
 
@@ -488,10 +489,10 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 21.20-CL-20978394 | [FortForge](https://fortforge.co.uk/download/2f0b18cd-0d8d-4db5-9209-365dd94d0bb3/build) |
 | 21.20-CL-21035704 | [FortForge](https://fortforge.co.uk/download/71cf07a7-646d-4f90-9aa2-eaa89279f8ae/build) |
 | 21.30-CL-21102315 | [Reboot](https://builds.rebootfn.org/windows-21.30.zip) |
-| 21.30-CL-21155462 | [Carbon](https://cdn.cbn.lol/21.30) · [FortForge](https://fortforge.co.uk/download/635d0bf6-7718-48e1-8106-a80ec93cabb4/build) |
+| 21.30-CL-21155462 | [FortForge](https://fortforge.co.uk/download/635d0bf6-7718-48e1-8106-a80ec93cabb4/build) |
 | 21.40-CL-21348157 | [Reboot](https://builds.rebootfn.org/windows-21.40.zip) |
-| 21.40-CL-21407327 | [Carbon](https://cdn.cbn.lol/21.40) · [FortForge](https://fortforge.co.uk/download/322311a9-7367-4815-8004-44f66bd75e1b/build) |
-| 21.50-CL-21657658 | [Reboot](https://builds.rebootfn.org/windows-21.50.zip) · [FortForge](https://fortforge.co.uk/download/f1937854-2514-4236-a46a-550c292e8b2a/build) · [Carbon](https://cdn.cbn.lol/21.50) |
+| 21.40-CL-21407327 | [FortForge](https://fortforge.co.uk/download/322311a9-7367-4815-8004-44f66bd75e1b/build) |
+| 21.50-CL-21657658 | [Reboot](https://builds.rebootfn.org/windows-21.50.zip) · [FortForge](https://fortforge.co.uk/download/f1937854-2514-4236-a46a-550c292e8b2a/build) |
 | 21.51-CL-21735703 | [Reboot](https://builds.rebootfn.org/windows-21.51.zip) · [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTIxLjUxLUNMLTIxNzM1NzAzLjd6&start=1) · [FortForge](https://fortforge.co.uk/download/7e6e9462-8639-4f9c-b7fd-ba0c0b6b5e70/build) |
 
 ### Season 22 (Chapter 3, Season 4)
@@ -501,9 +502,9 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 22.00-CL-22026835 | [Reboot](https://builds.rebootfn.org/windows-22.00.zip) |
 | 22.00-CL-22072684 | Lost |
 | 22.00-CL-22107157 | Lost |
-| 22.00-CL-22149829 | [Carbon](https://cdn.cbn.lol/22.00) · [FortForge](https://fortforge.co.uk/download/1701749a-ad06-4b2c-ae11-d8f60a47c6f6/build) |
+| 22.00-CL-22149829 | [FortForge](https://fortforge.co.uk/download/1701749a-ad06-4b2c-ae11-d8f60a47c6f6/build) |
 | 22.10-CL-22240570 | [Reboot](https://builds.rebootfn.org/windows-22.10.zip) |
-| 22.10-CL-22429549 | [Carbon](https://cdn.cbn.lol/22.10) · [FortForge](https://fortforge.co.uk/download/0c9fda6f-83d9-4253-b180-4bae6d3b7ee3/build) |
+| 22.10-CL-22429549 | [FortForge](https://fortforge.co.uk/download/0c9fda6f-83d9-4253-b180-4bae6d3b7ee3/build) |
 | 22.20-CL-22523251 | [JinxArchive](https://bstlar.com/18229/22.20) |
 | 22.20-CL-22600409 | [FortForge](https://fortforge.co.uk/download/701c337f-ca7c-4af8-9e51-6ff31b261486/build) |
 | 22.30-CL-22803135 | [FortForge](https://fortforge.co.uk/download/d291143e-8aa6-4a97-8d30-5251b4f1bfe2/build) |
@@ -518,7 +519,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | Build | Download Links |
 | :--- | :--- |
 | 23.00-CL-23344627 | [JinxArchive](https://bstlar.com/18229/23.00) · [FortForge](https://fortforge.co.uk/download/248a6df9-b267-4764-ad1c-ccae191f2c26/build) · [Archive.org](https://archive.org/download/23.20-cl-23783097/23.00-CL-23344627.7z) |
-| 23.10-CL-23443094 | [Reboot](https://builds.rebootfn.org/windows-23.10.rar) · [FortForge](https://fortforge.co.uk/download/03fbcdfa-a1bd-4fbb-a5b0-ef71f115fdf5/build) · [Carbon](https://cdn.cbn.lol/23.10) · [Archive.org](https://archive.org/download/23.20-cl-23783097/23.10-CL-23443094.rar) · [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTIzLjEwLUNMLTIzNDQzMDk0Ljd6&start=1) |
+| 23.10-CL-23443094 | [Reboot](https://builds.rebootfn.org/windows-23.10.rar) · [FortForge](https://fortforge.co.uk/download/03fbcdfa-a1bd-4fbb-a5b0-ef71f115fdf5/build) · [Archive.org](https://archive.org/download/23.20-cl-23783097/23.10-CL-23443094.rar) · [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTIzLjEwLUNMLTIzNDQzMDk0Ljd6&start=1) |
 | 23.10-CL-23572221 | [Fn-Builds](https://fn-builds.com/download.php?id=KytGb3J0bml0ZStSZWxlYXNlLTIzLjEwLUNMLTIzNTcyMjIxLjd6&start=1) · [FortForge](https://fortforge.co.uk/download/f7a013b2-dfe8-4a0b-93ee-121292909616/build) |
 | 23.20-CL-23659353 | [Reboot](https://builds.rebootfn.org/windows-23.20.zip) |
 | 23.20-CL-23783097 | [Archive.org](https://archive.org/download/23.20-cl-23783097/23.20-CL-23783097.zip) · [FortForge](https://fortforge.co.uk/download/47228000-d66b-4aa9-ab54-e5fa977a835e/build) |
@@ -537,7 +538,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 24.01-CL-24757023 | Lost |
 | 24.10-CL-24770548 | [Reboot](https://builds.rebootfn.org/windows-24.10.zip) |
 | 24.10-CL-24903530 | Unavailable |
-| 24.20-CL-24939793 | [Reboot](https://builds.rebootfn.org/windows-24.20.rar) · [Carbon](https://cdn.cbn.lol/24.20) · [JinxArchive](https://bstlar.com/18229/24.20) · [FortForge](https://fortforge.co.uk/download/c4910091-eb16-415f-a978-0556d02aa219/build) |
+| 24.20-CL-24939793 | [Reboot](https://builds.rebootfn.org/windows-24.20.rar) · [JinxArchive](https://bstlar.com/18229/24.20) · [FortForge](https://fortforge.co.uk/download/c4910091-eb16-415f-a978-0556d02aa219/build) |
 | 24.20-CL-25019967 | [FortForge](https://fortforge.co.uk/download/5a39bfe2-b950-4e7e-a15b-e4a5242e72fc/build) |
 | 24.20-CL-25058254 | [FortForge](https://fortforge.co.uk/download/a85ce745-72bf-48d6-bdfb-a2ad55927a1f/build) |
 | 24.20-CL-25156858 | [Archive.org #1](https://archive.org/download/fn-v24-archive/builds/24.20-CL-25156858.7z) · [Archive.org #2](https://archive.org/download/24.20-cl-25156858/24.20-CL-25156858.zip) · [Gofile](https://gofile.io/d/cw0eee) · [FortForge](https://fortforge.co.uk/download/e767d3b4-237e-4f76-87a9-ff57b5213693/build) |
@@ -574,8 +575,8 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 
 | Build | Download Links |
 | :--- | :--- |
-| 27.00-CL-29072304 | [Reboot](https://builds.rebootfn.org/windows-27.00.zip) · [Carbon](https://cdn.cbn.lol/27.00) · [FortForge](https://fortforge.co.uk/download/cc247cb1-11c0-4e81-9dca-2928c603153e/build) |
-| 27.10-CL-29552510 | [Reboot](https://builds.rebootfn.org/windows-27.10.zip) · [Carbon](https://cdn.cbn.lol/27.10) · [FortForge](https://fortforge.co.uk/download/910cf670-87ab-4717-8cd7-40b3c4446291/build) |
+| 27.00-CL-29072304 | [Reboot](https://builds.rebootfn.org/windows-27.00.zip) · [FortForge](https://fortforge.co.uk/download/cc247cb1-11c0-4e81-9dca-2928c603153e/build) |
+| 27.10-CL-29552510 | [Reboot](https://builds.rebootfn.org/windows-27.10.zip) · [FortForge](https://fortforge.co.uk/download/910cf670-87ab-4717-8cd7-40b3c4446291/build) |
 | 27.11-CL-29739262 | [Reboot](https://builds.rebootfn.org/windows-27.11.rar) · [Gofile #1](https://gofile.io/d/MfJHqg) · [JinxArchive](https://bstlar.com/18229/27.11) · [Gofile #2](https://gofile.io/d/337aba8a-05a7-48ab-a026-f7b107a77d48) · [FortForge](https://fortforge.co.uk/download/242931f8-9abf-487a-b3ff-4f1cc775a3bf/build) |
 
 ---
@@ -587,7 +588,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | Build | Download Links |
 | :--- | :--- |
 | 28.00-CL-29915848 | [Gofile](https://gofile.io/d/uDTffQ) · [JinxArchive](https://bstlar.com/18229/28.00) · [FortForge](https://fortforge.co.uk/download/23bf6a42-391e-4251-961b-ff18c020720d/build) |
-| 28.01-CL-30106568 | Manifest Available |
+| 28.01-CL-30106568 | [FortForge](https://fortforge.co.uk/download/82bf9df4-0e64-479e-8a2a-a4d8617b2863/build) |
 | 28.01-CL-30313795 | [FortForge](https://fortforge.co.uk/download/02a8bbf8-ebd2-4412-b64e-39ed8d6bdb42/build) |
 | 28.10-CL-30676362 | Manifest Available |
 | 28.10-CL-30835064 | [FortForge](https://fortforge.co.uk/download/7db54eed-6554-47f7-817c-31f8e1f0aa5e/build) |
@@ -599,7 +600,7 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 
 | Build | Download Links |
 | :--- | :--- |
-| 29.00-CL-31978752 | [JinxArchive](https://bstlar.com/18229/29.00) |
+| 29.00-CL-31978752 | [JinxArchive](https://bstlar.com/18229/29.00) · [FortForge](https://fortforge.co.uk/download/ae27dabf-d0ad-494e-9327-1a59a2dab48f/build) |
 | 29.00-CL-32116959 | [Gofile](https://gofile.io/d/cw0eee) · [Gofile 2 (Direct Link)](https://store8.gofile.io/download/web/4f6fd32e-9eff-4c66-9b2d-02f1273fdf78/29.00-CL-32116959.7z) · [FortForge](https://fortforge.co.uk/download/c16788d2-c383-4cc8-be56-cb792ccbd7e0/build) |
 | 29.01-CL-32291970 | [FortForge](https://fortforge.co.uk/download/502f77c1-5c8b-4b7a-b6c1-4eb9f30acc0d/build) |
 | 29.10-CL-32391220 | Manifest Available |
@@ -790,11 +791,25 @@ A basically complete archive of Windows Fortnite builds. If anything is missing 
 | 42.40-CL-59086525 | [FortForge](https://fortforge.co.uk/download/a7b2b807-e288-41af-abb7-b043e6fdf07a/build) |
 | 42.40-CL-59343437 | Manifest Available |
 
-### Season 43 (Chapter 7 Mini Season 1 - Current)
+---
+
+## Chapter 8
+
+### Season 43 (Chapter 8, Season 1)
 
 | Build | Download Links |
 | :--- | :--- |
-| 43.00-CL-59596594 | Current Version (Manifest Available) |
+| 43.00-CL-59596594 | [FortForge](https://fortforge.co.uk/download/ab2ab020-c255-4580-8754-71a9b035711b/build) |
+| 43.10-CL-60118918 | [FortForge](https://fortforge.co.uk/download/b7285edb-5851-4088-822d-209353146ae2/build) |
+| 43.11-CL-60803671 | [FortForge](https://fortforge.co.uk/download/124467d5-7b6a-4d61-bd5a-b471ad9dcf3c/build) |
+
+### Season 44 (Chapter 8, Season 2 - Current)
+
+| Build | Download Links |
+| :--- | :--- |
+| 44.00-CL-61084164 | [FortForge](https://fortforge.co.uk/download/28481328-1c15-4a2b-ba55-73cc6733aa68/build) |
+| 44.00-CL-61384392 | [FortForge](https://fortforge.co.uk/download/5f97bfe2-3e6d-4a8f-ada9-48a32d5216bb/build) |
+| 44.10-CL-61568780 | [FortForge](https://fortforge.co.uk/download/d3e3bb55-51ad-499b-8a4e-d151141bf6f4/build) |
 
 ---
 
